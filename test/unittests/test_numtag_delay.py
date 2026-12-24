@@ -79,7 +79,8 @@ def test_a_couple_waits_two_seconds():
 
 
 def test_language_without_a_lexicon_captures_at_once():
-    skill = _handle("ja-jp", "5")
+    # zxx is the ISO 639 code for "no linguistic content"
+    skill = _handle("zxx", "5")
     skill.schedule_event.assert_not_called()
     skill._take_screenshot_impl.assert_called_once()
 
