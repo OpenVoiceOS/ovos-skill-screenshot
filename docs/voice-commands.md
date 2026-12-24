@@ -69,7 +69,7 @@ Each sentence below is one form that the templates of that language accept.
 | ru-RU | "Возьмите скриншот" | "где сохранены скриншоты" | "Сделай скриншот 5 секунды" |
 | sv-SE | "ta en skärmdump" | "var finns mina skärmdumpar sparade" | "ta en skärmdump om 5 sekunder" |
 
-A native speaker can correct the files in `locale/<language>/`.
+A native speaker can correct the sentences in [OVOS Localize](https://openvoiceos.github.io/beta-technical-manual/ovos-localize-tutorial/). The files are in `locale/<language>/`.
 
 ---
 [Home](index.md) · [Capture and bus messages →](capture.md)

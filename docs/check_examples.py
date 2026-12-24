@@ -165,6 +165,11 @@ if "show_notification" in source:
     topics.add("ovos.notification.api.set")  # the topic that the GUI interface sends
 check("capture.md: bus messages", sorted(topics), sorted(
     r[0].strip("`") for r in table(CAPTURE, "| Message | The skill | Data | When |")))
+sent = re.search(r'"ovos\.display\.screenshot\.get",\s*\{"(\w+)"', source)[1]
+reply = re.search(r'data\.get\("(\w+)"\)',
+                  ast.get_source_segment(source, methods["handle_screenshot_taken"]))[1]
+rows = table(CAPTURE, "| Message | The skill | Data | When |")
+check("capture.md: bus data", [f"`{sent}`", f"`{reply}`"], [r[2].split(",")[0] for r in rows[:2]])
 
 print(f"compared {compared} items from {len(PAGES)} pages, {len(errors)} differences")
 for error in errors:

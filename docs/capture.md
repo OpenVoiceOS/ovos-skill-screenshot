@@ -36,7 +36,7 @@ The repositories of [ovos-shell](https://github.com/OpenVoiceOS/ovos-shell) and 
 }
 ```
 
-The skill sends the folder to ovos-shell. [ovos-shell](https://github.com/OpenVoiceOS/ovos-shell/blob/master/application/qml/main.qml) saves an image of its main view as `screen-<hhmmss>-<ddMMyy>.png`, and replies with the file path. The skill speaks when the reply arrives. With no reply, the skill says nothing.
+The skill sends the folder to ovos-shell. [ovos-shell](https://github.com/OpenVoiceOS/ovos-shell/blob/master/application/qml/main.qml) starts to save an image of its main view as `screen-<hhmmss>-<ddMMyy>.png`, and replies with the file path. The reply does not wait for the save, and it does not report an error. The skill speaks when the reply arrives, so it says "screenshot taken" even when ovos-shell cannot save the file. With no reply, the skill says nothing.
 
 ![Sample image with an ovos-shell file name, screen-124907-181124](https://github.com/user-attachments/assets/dde3b4ec-33f2-4f2c-a17f-2b8550c4cc81)
 

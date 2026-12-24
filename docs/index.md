@@ -14,7 +14,7 @@ flowchart TD
     ask["You ask for a screenshot"] --> delay{"Delay in the sentence?"}
     delay -- yes --> wait["The skill waits"] --> method
     delay -- no --> method{"gui.extension selects ovos-shell?"}
-    method -- yes --> shell["ovos-shell saves the image and replies"] --> done["The skill says that the screenshot is taken"]
+    method -- yes --> shell["ovos-shell starts the capture and replies with the file path"] --> done["The skill says that the screenshot is taken"]
     method -- no --> mss["mss saves the image"] --> done
     mss -- error --> failed["The skill says that the screenshot failed"]
 ```
