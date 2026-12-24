@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.1a5](https://github.com/OpenVoiceOS/ovos-skill-screenshot/tree/1.7.1a5) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-screenshot/compare/1.7.1a4...1.7.1a5)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#99](https://github.com/OpenVoiceOS/ovos-skill-screenshot/pull/99) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [1.7.1a4](https://github.com/OpenVoiceOS/ovos-skill-screenshot/tree/1.7.1a4) (2026-12-24)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-screenshot/compare/1.7.1a3...1.7.1a4)
